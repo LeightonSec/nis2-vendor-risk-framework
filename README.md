@@ -50,7 +50,7 @@ NIS2 applies to **essential** and **important** entities across 18 sectors:
 ```
 nis2-tpra/
 ├── README.md                        ← You are here
-├── vendor-questionnaire.md          ← Questionnaire sent to vendors (50 questions)
+├── vendor-questionnaire.md          ← Questionnaire sent to vendors (56 questions)
 ├── scoring-framework.md             ← Scoring rubric, domain weights, risk rating methodology
 ├── assessment-report-template.md   ← Blank fillable report produced per vendor
 └── worked-example.md               ← Fictional end-to-end assessment (Nexora Analytics)
@@ -67,7 +67,7 @@ Not every supplier warrants the same depth of assessment. Prioritise by:
 - **Criticality**: Does this vendor underpin a service you deliver under NIS2?
 - **Data access**: Do they process personal data, operational data, or classified information?
 - **Integration depth**: Do they have network access, code deployment rights, or admin credentials?
-- **Regulatory status**: Are they an ICT third-party provider under NIS2 Art. 26?
+- **Regulatory status**: Are they a managed service provider in scope of NIS2 Art. 28, or otherwise subject to the Art. 21 security measures as an essential or important entity?
 
 | Tier | Criteria | Assessment Frequency |
 |---|---|---|

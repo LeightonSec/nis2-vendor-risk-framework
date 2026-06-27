@@ -19,7 +19,7 @@ This is a documentation-only repository. No code, no API keys, no servers.
 
 | File | Purpose |
 |------|---------|
-| `vendor-questionnaire.md` | 50-question questionnaire sent to vendors |
+| `vendor-questionnaire.md` | 56-question questionnaire sent to vendors |
 | `scoring-framework.md` | Scoring rubric, domain weights, risk rating methodology |
 | `assessment-report-template.md` | Blank fillable report produced per vendor assessment |
 | `worked-example.md` | Complete fictional end-to-end assessment (Nexora Analytics / VoltGrid Energy) |
@@ -57,7 +57,7 @@ This is a documentation-only repository. No code, no API keys, no servers.
 ## Current Status
 
 ✅ Complete — LeightonSec/nis2-vendor-risk-framework
-✅ 50-question vendor questionnaire across 10 NIS2 domains
+✅ 56-question vendor questionnaire across 10 NIS2 domains
 ✅ Scoring rubric with domain weights (0–3 per question)
 ✅ Blank assessment report template
 ✅ Full worked example — Nexora Analytics B.V. / VoltGrid Energy GmbH

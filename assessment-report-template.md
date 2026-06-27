@@ -42,7 +42,7 @@
 > *Describe which systems, services, or processes were in scope for this assessment.*
 
 **Methodology:**
-> *State that this assessment used the NIS2 TPRA vendor questionnaire (50 questions across 10 domains) scored using the defined 0–3 rubric and weighted domain model. Note any deviations.*
+> *State that this assessment used the NIS2 TPRA vendor questionnaire (56 questions across 10 domains) scored using the defined 0–3 rubric and weighted domain model. Note any deviations.*
 
 **Limitations:**
 > *Document any constraints — e.g., vendor declined to share certain evidence, N/A responses accepted, questions excluded.*

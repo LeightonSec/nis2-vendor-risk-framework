@@ -513,4 +513,4 @@ I confirm that the responses provided in this questionnaire are accurate and com
 
 ---
 
-*Questionnaire version: 1.0 | Framework: EU NIS2 Article 21(2) | 50 questions across 10 domains*
+*Questionnaire version: 1.0 | Framework: EU NIS2 Article 21(2) | 56 questions across 10 domains*

@@ -97,7 +97,7 @@ Where:
 | 10 — Training | 5 | 15 |
 | **Total** | **56** | **168** |
 
-> Note: The questionnaire contains 50 questions (two questions in certain sections cover multiple sub-points). Assessors may split compound questions into discrete scored items; adjust denominators accordingly.
+> Note: The questionnaire contains 56 discrete scored questions across the 10 domains (six domains have 6 questions, four have 5), for a maximum raw score of 168. If any questions are accepted as N/A, reduce the relevant domain's denominator accordingly.
 
 ### Step 3 — Apply Domain Weights
 

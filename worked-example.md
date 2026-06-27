@@ -27,7 +27,7 @@ A Dutch SaaS company providing operational analytics and automated reporting to 
 
 ## Vendor Questionnaire Responses (Summarised)
 
-The following summarises Nexora's responses to the 50-question NIS2 vendor questionnaire. Full responses and supporting evidence are retained in VoltGrid's GRC system.
+The following summarises Nexora's responses to the 56-question NIS2 vendor questionnaire. Full responses and supporting evidence are retained in VoltGrid's GRC system.
 
 ### Section 1 — Security Policies & Governance
 
